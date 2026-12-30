@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "bwt_autobrewer",
+  "version": "${version}",
+  "name": "BWT AutoBrewer",
+  "description": "A client-side brewing assistant that automates ordinary brewing-stand inventory actions.",
+  "authors": ["BWT"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.bwt.autobrewer.BWTAutoBrewerClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
